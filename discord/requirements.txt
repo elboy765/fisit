@@ -1,0 +1,6 @@
+discord.py
+pyautogui
+opencv-python
+numpy
+pillow
+pytesseract
